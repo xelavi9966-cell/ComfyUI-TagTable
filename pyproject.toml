@@ -6,6 +6,6 @@ license = { text = "MIT" }
 dependencies = []
 
 [tool.comfy]
-publisher = "pat-efd6fb3f-a11f-48e3-8b5b-4c42684e497a"
+PublisherId = "xelavi"
 display_name = "Tag Table"
 icon = ""
